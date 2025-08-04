@@ -1,5 +1,5 @@
 # ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided Sequence Alignment
-**[📄 Paper](https://arxiv.org/abs/2506.22967) | [🌐 Project Page](https://amir-aghdam.github.io/act-align/)**  
+
 
 This repository contains code and instructions for reproducing results from our paper:  
 **"ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided Sequence Alignment"**
@@ -116,25 +116,3 @@ Performs video classification using DTW alignment and evaluates Top-1, Top-2, an
 ---
 
 
-
-## 📊 Citation
-
-If you find this work useful in your research, please consider citing:
-
-```bibtex
-@misc{aghdam2025actalignzeroshotfinegrainedvideo,
-    title={ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided Sequence Alignment}, 
-    author={Amir Aghdam and Vincent Tao Hu},
-    year={2025},
-    eprint={2506.22967},
-    archivePrefix={arXiv},
-    primaryClass={cs.CV},
-    url={https://arxiv.org/abs/2506.22967},
-    }
-```
-
----
-
-## 📬 Contact
-
-Please feel free to reach out to me for any questions or collaboration opportunities using the information on my Github profile.
